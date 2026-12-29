@@ -64,7 +64,7 @@ metadata:
 
 ### 步骤 5：转可打印 HTML / PDF
 
-- 用 `scripts/md2html.py` 出多版本：`python3 scripts/md2html.py 检索表.md [字号pt] [栏数1/2] [行距] [边距mm]`
+- 用 `scripts/md2html.py` 出多版本：`python3 scripts/md2html.py 检索表.md [字号pt] [栏数1/2] [行距] [边距mm] -o 检索表.html`
 - **减页四旋钮（按效果排序）**：双栏 > 字号 > 行距 > 边距。先出双栏 9–10pt 版给用户挑。
 - 最终 PDF：浏览器打印（⌘P → 缩放/边距可实时看页数 → 存储为 PDF）。
 - ⚠️ 本机无头 WebKit 直接出 PDF 分页不可靠（createPDF 只出 1 页、NSPrintOperation 空输出），不要走这条路；需要命令行稳定出 PDF 再考虑装 pandoc（须先经用户同意）。
