@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# 中间产物
+_img*/
+_extract*/
+
+# 生成产物
+*.html
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
