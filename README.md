@@ -10,7 +10,13 @@
 
 ## 用法
 
-作为 pi skill 使用，把本目录放入 skills 目录即可。触发词：开卷考试、检索表、答题手册、PDF 转大纲。
+安装（Pi 或任何支持 Agent Skills 的工具）：
+
+```bash
+git clone git@github.com:raint42/openbook-exam.git ~/.pi/agent/skills/openbook-exam
+```
+
+重启或 `/reload` 后生效。触发词：开卷考试、检索表、答题手册、PDF 转大纲（或 `/skill:openbook-exam` 手动指定）。
 
 工作流 5 步：通读材料 → 确认检索表标准 → 写检索表 → 写答题手册 → 转可打印 HTML。
 
