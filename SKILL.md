@@ -1,6 +1,6 @@
 ---
 name: openbook-exam
-description: 把课件/PDF 整理成开卷考试用的快速检索表和论述题答题手册，并输出可打印的 HTML/PDF。当用户需要准备开卷考试、做检索表、做答题手册、把 PDF/PPT 通读整理成大纲、或把笔记转成可打印文档时使用。适用场景：开卷考试、期末复习资料、检索表、答题手册、PDF 转大纲、PDF 转 HTML。Use for: open-book exam prep, cheat sheet, retrieval table, answer handbook, PDF-to-outline, notes-to-printable HTML.
+description: "把课件/PDF 整理成开卷考试用的快速检索表和论述题答题手册，并输出可打印的 HTML/PDF。当用户需要准备开卷考试、做检索表、做答题手册、把 PDF/PPT 通读整理成大纲、或把笔记转成可打印文档时使用。适用场景：开卷考试、期末复习资料、检索表、答题手册、PDF 转大纲、PDF 转 HTML。Use for: open-book exam prep, cheat sheet, retrieval table, answer handbook, PDF-to-outline, notes-to-printable HTML."
 license: MITNC-1.1
 compatibility: macOS (OCR via Vision, zero install); Linux/Windows need self-provided OCR
 metadata:
